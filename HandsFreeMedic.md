@@ -12,7 +12,7 @@ This app records patient data in a text file by asking user questions and listen
 * First, the system checks the confidence rate from Google. If it is less than 0.9 (90%), the system tells the user to say it again. 
 * Second, if the confidence rate is more than 0.9, the system repeats what it hears from the user and asks the user if it is correct or wrong. You can find a sample conversation below.
 
-- Google Cloud Credential needs to be set. You will need a google account and .json file set credentials.
+* Google Cloud Credential needs to be set. You will need a google account and .json file set credentials.
 
 System	                                             User
 ---------------------------------------------------------------------
