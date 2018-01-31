@@ -14,7 +14,7 @@ This app records patient data in a text file by asking user questions and listen
 
 * Google Cloud Credential needs to be set. You will need a google account and .json file set credentials.
 
-System	                                             User
+System ----------------------------------------------  User
 _____________________________________________________________________
 Hi. This is hands free medic app!                      -
 ---------------------------------------------------------------------
