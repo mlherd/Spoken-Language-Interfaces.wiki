@@ -16,13 +16,13 @@ This app records patient data in a text file by asking user questions and listen
 
 # System --------------------------------------   User
 ________________________________________________________________
-Hi. This is hands free medic app! -------------------   -
+Hi. This is hands free medic app! --------------------------------- -
 ________________________________________________________________
-What is patient’s name?	------------------------------ Julie
+What is patient’s name?	--------------------------------- Julie
 ________________________________________________________________
-You said Julie. yes or no?	                      yes
+You said Julie. yes or no? --------------------------------- yes
 ________________________________________________________________
-What is patient’s temperature?	                      60
+What is patient’s temperature? --------------------------------- 60
 ________________________________________________________________
 You said 16. Yes or no?                        	      no
 ________________________________________________________________
